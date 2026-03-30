@@ -1,0 +1,8 @@
+google-adk
+sqlalchemy
+psycopg2-binary
+pydantic-settings
+python-dotenv
+uvicorn
+fastapi
+dateparser
